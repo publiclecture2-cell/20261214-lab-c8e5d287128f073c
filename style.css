@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "Shinyar";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@r-2/r/%EC%8B%A0%EC%95%BC%EB%A5%B4%EC%B2%B4R.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Shinyar";
+  src: url("https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@r-2/r/%EC%8B%A0%EC%95%BC%EB%A5%B4%EC%B2%B4B.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root{color-scheme:light;background:#f8f6ee;color:#24221f;font-family:Shinyar,serif}
+*{box-sizing:border-box} body{margin:0}
+.wrap{max-width:76rem;margin:auto;padding-inline:clamp(1rem,4vw,3rem)}
+a{color:#a82c1c;text-underline-offset:.2em} a:focus-visible{outline:2px solid}
+header{border-bottom:3px solid;margin-bottom:1.35rem;padding:1.2rem 0 1rem}
+header a{color:inherit;text-decoration:none;font-size:clamp(2.8rem,9vw,7rem);font-weight:700;line-height:1}
+header span{color:#a82c1c} nav{margin-top:.7rem}
+nav a{color:#a82c1c;font-size:1rem;text-decoration:underline}
+.front{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:start}
+figure{margin:0} img{width:100%;height:auto;display:block} figcaption{margin-top:.45rem;color:#5d5952;font-size:.86rem}
+h1,h2{margin-top:0} h1{font-size:clamp(1.9rem,5vw,3.5rem);line-height:1.18}
+h2{font-size:1.35rem;color:#a82c1c;padding-bottom:.45rem;border-bottom:1px solid #24221f}
+ul{padding-left:1.25rem} li{line-height:1.55;margin:.65rem 0}
+.archive{margin-top:2rem} main{padding-bottom:3rem}
+.story{max-width:48rem;margin:auto;font-size:1.06rem;line-height:1.75}
+.story section{margin-top:2rem}.story .lead{font-weight:700}.note{font-size:.87rem;color:#5d5952}
+@media(max-width:690px){.front{grid-template-columns:1fr}}
