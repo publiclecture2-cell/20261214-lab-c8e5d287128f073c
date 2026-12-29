@@ -104,6 +104,7 @@ async function endpoint(req,env,path){
 }
 export default {async fetch(req,env){
   const u=new URL(req.url),p=u.pathname,m=req.method;
+  if(p==='/' && (m==='GET'||m==='HEAD'))return env.ASSETS.fetch(new Request(new URL('/index.html',u),req));
   if(p.startsWith('/_studio'))return new Response('Not found',{status:404});
   if(p==='/studio-assets/style.css'||p==='/studio-assets/editor.js'||p==='/studio-assets/login.js')return env.ASSETS.fetch(req);
   if(p!=='/admin'&&!p.startsWith('/admin/'))return env.ASSETS.fetch(req);
