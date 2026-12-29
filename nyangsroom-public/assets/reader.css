@@ -1,4 +1,4 @@
-@font-face{font-family:Hankc;src:url("Hankc.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:Hankc;src:url("/assets/Hankc.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 :root{--paper:#f3f2ec;--ink:#172622;--muted:#475950;--line:#cbcfc1;--accent:#0c5d47;--type:"Hankc","Noto Serif KR",Georgia,serif}
 *{box-sizing:border-box}
 body.reader{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--type)}
@@ -116,3 +116,5 @@ a:focus-visible,button:focus-visible{outline:2px solid #0877bd;outline-offset:4p
  .industry-menu:has(.industry-more[open]){flex-wrap:wrap}
  .industry-links{position:absolute;top:100%;left:0;z-index:5;box-shadow:0 8px 16px #17262225}
 }
+
+.reader-footer-links{margin-inline-start:auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:flex-end}

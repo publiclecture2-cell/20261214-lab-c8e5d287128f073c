@@ -1,0 +1,10 @@
+/.studio-private/
+/__pycache__/
+/cms.sqlite3*
+/article-drafts/
+/article-decisions/
+/planning-articles/
+/cardnews/state.json
+/state.json
+/new-items.jsonl
+/practice-items.jsonl

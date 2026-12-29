@@ -1,0 +1,266 @@
+{
+  "title": "1930년 문 연 명동 신세계 옛 본관, 외벽은 새해맞이 무대로",
+  "source": "https://r114.com/trends/stories/4444a6fa-284b-8090-affa-ca656077d95f",
+  "cards": [
+    {
+      "bg": "#10262b",
+      "layers": [
+        {
+          "type": "text",
+          "content": "NYANGSROOM  /  명동 건축 이야기",
+          "x": 84,
+          "y": 102,
+          "w": 900,
+          "size": 28,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "명동 옛 본관,\n새해 무대가 되다",
+          "x": 108,
+          "y": 337,
+          "w": 900,
+          "size": 78,
+          "font": "sans-serif",
+          "color": "#ffe8b5",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "백화점에서\n새해 카운트다운 무대로",
+          "x": 84,
+          "y": 679,
+          "w": 900,
+          "size": 44,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "Nyangsroom  ·  부동산 저널",
+          "x": 84,
+          "y": 1057,
+          "w": 900,
+          "size": 24,
+          "font": "sans-serif",
+          "color": "#dbebe9",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "01  /  04",
+          "x": 84,
+          "y": 1246,
+          "w": 900,
+          "size": 29,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "bg": "#232941",
+      "layers": [
+        {
+          "type": "text",
+          "content": "NYANGSROOM  /  건물의 시작",
+          "x": 84,
+          "y": 102,
+          "w": 900,
+          "size": 28,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "1930년\n문을 열다",
+          "x": 84,
+          "y": 308,
+          "w": 900,
+          "size": 87,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "명동 옛 본관은\n미쓰코시 경성점으로\n문을 열었다.",
+          "x": 84,
+          "y": 679,
+          "w": 900,
+          "size": 44,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "자료: Nyangsroom · 부동산114",
+          "x": 84,
+          "y": 1057,
+          "w": 900,
+          "size": 24,
+          "font": "sans-serif",
+          "color": "#dbebe9",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "02  /  04",
+          "x": 84,
+          "y": 1246,
+          "w": 900,
+          "size": 29,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "bg": "#203638",
+      "layers": [
+        {
+          "type": "text",
+          "content": "NYANGSROOM  /  건물의 재사용",
+          "x": 84,
+          "y": 102,
+          "w": 900,
+          "size": 28,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "2007년\n리모델링",
+          "x": 84,
+          "y": 308,
+          "w": 900,
+          "size": 87,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "신세계는 옛 본관을\n철거하지 않고 고쳐\n명품관으로 활용했다.",
+          "x": 84,
+          "y": 679,
+          "w": 900,
+          "size": 44,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "자료: Nyangsroom · 부동산114",
+          "x": 84,
+          "y": 1057,
+          "w": 900,
+          "size": 24,
+          "font": "sans-serif",
+          "color": "#dbebe9",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "03  /  04",
+          "x": 84,
+          "y": 1246,
+          "w": 900,
+          "size": 29,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "bg": "#282540",
+      "layers": [
+        {
+          "type": "text",
+          "content": "NYANGSROOM  /  외벽의 변화",
+          "x": 84,
+          "y": 102,
+          "w": 900,
+          "size": 28,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "가로 72m\n높이 18m",
+          "x": 84,
+          "y": 308,
+          "w": 900,
+          "size": 87,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 700,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "2024년 11월 외벽에\n디지털 화면을 설치했다.",
+          "x": 84,
+          "y": 679,
+          "w": 900,
+          "size": 44,
+          "font": "sans-serif",
+          "color": "#f7f3ea",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "기사: 1930년 문 연 명동 신세계 옛 본관,\n외벽은 새해맞이 무대로\n원문: https://r114.com/trends/stories/4444a6fa-284b-8090-affa-ca656077d95f",
+          "x": 84,
+          "y": 1057,
+          "w": 900,
+          "size": 24,
+          "font": "sans-serif",
+          "color": "#dbebe9",
+          "weight": 400,
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "content": "04  /  04",
+          "x": 84,
+          "y": 1246,
+          "w": 900,
+          "size": 29,
+          "font": "sans-serif",
+          "color": "#9fe4d3",
+          "weight": 700,
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}

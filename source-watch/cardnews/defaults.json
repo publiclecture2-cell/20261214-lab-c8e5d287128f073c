@@ -1,0 +1,242 @@
+[
+  {
+    "background": "#10262b",
+    "boxes": [
+      {
+        "id": "머리말",
+        "text": "NYANGSROOM  /  명동 건축 이야기",
+        "x": 84,
+        "y": 146,
+        "w": 900,
+        "size": 40,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "제목",
+        "text": "명동 옛 본관의\n새로운 쓰임",
+        "x": 84,
+        "y": 440,
+        "w": 900,
+        "size": 124,
+        "color": "#f7f3ea",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "본문",
+        "text": "백화점에서\n새해 카운트다운 무대로",
+        "x": 84,
+        "y": 970,
+        "w": 900,
+        "size": 63,
+        "color": "#f7f3ea",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "출처",
+        "text": "Nyangsroom  ·  부동산 저널",
+        "x": 84,
+        "y": 1510,
+        "w": 900,
+        "size": 34,
+        "color": "#dbebe9",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "쪽번호",
+        "text": "01  /  04",
+        "x": 84,
+        "y": 1780,
+        "w": 900,
+        "size": 42,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "background": "#232941",
+    "boxes": [
+      {
+        "id": "머리말",
+        "text": "NYANGSROOM  /  건물의 시작",
+        "x": 84,
+        "y": 146,
+        "w": 900,
+        "size": 40,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "제목",
+        "text": "1930년\n문을 열다",
+        "x": 84,
+        "y": 440,
+        "w": 900,
+        "size": 124,
+        "color": "#f7f3ea",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "본문",
+        "text": "명동 옛 본관은\n미쓰코시 경성점으로\n문을 열었다.",
+        "x": 84,
+        "y": 970,
+        "w": 900,
+        "size": 63,
+        "color": "#f7f3ea",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "출처",
+        "text": "자료: Nyangsroom · 부동산114",
+        "x": 84,
+        "y": 1510,
+        "w": 900,
+        "size": 34,
+        "color": "#dbebe9",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "쪽번호",
+        "text": "02  /  04",
+        "x": 84,
+        "y": 1780,
+        "w": 900,
+        "size": 42,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "background": "#203638",
+    "boxes": [
+      {
+        "id": "머리말",
+        "text": "NYANGSROOM  /  건물의 재사용",
+        "x": 84,
+        "y": 146,
+        "w": 900,
+        "size": 40,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "제목",
+        "text": "2007년\n리모델링",
+        "x": 84,
+        "y": 440,
+        "w": 900,
+        "size": 124,
+        "color": "#f7f3ea",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "본문",
+        "text": "신세계는 옛 본관을\n철거하지 않고 고쳐\n명품관으로 활용했다.",
+        "x": 84,
+        "y": 970,
+        "w": 900,
+        "size": 63,
+        "color": "#f7f3ea",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "출처",
+        "text": "자료: Nyangsroom · 부동산114",
+        "x": 84,
+        "y": 1510,
+        "w": 900,
+        "size": 34,
+        "color": "#dbebe9",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "쪽번호",
+        "text": "03  /  04",
+        "x": 84,
+        "y": 1780,
+        "w": 900,
+        "size": 42,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "background": "#282540",
+    "boxes": [
+      {
+        "id": "머리말",
+        "text": "NYANGSROOM  /  외벽의 변화",
+        "x": 84,
+        "y": 146,
+        "w": 900,
+        "size": 40,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "제목",
+        "text": "가로 72m\n높이 18m",
+        "x": 84,
+        "y": 440,
+        "w": 900,
+        "size": 124,
+        "color": "#f7f3ea",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "id": "본문",
+        "text": "2024년 11월 외벽에\n디지털 화면을 설치했다.",
+        "x": 84,
+        "y": 970,
+        "w": 900,
+        "size": 63,
+        "color": "#f7f3ea",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "출처",
+        "text": "기사: 1930년 문 연 명동 신세계 옛 본관,\n외벽은 새해맞이 무대로\n원문: https://r114.com/trends/stories/4444a6fa-284b-8090-affa-ca656077d95f",
+        "x": 84,
+        "y": 1510,
+        "w": 900,
+        "size": 34,
+        "color": "#dbebe9",
+        "weight": 400,
+        "align": "left"
+      },
+      {
+        "id": "쪽번호",
+        "text": "04  /  04",
+        "x": 84,
+        "y": 1780,
+        "w": 900,
+        "size": 42,
+        "color": "#9fe4d3",
+        "weight": 700,
+        "align": "left"
+      }
+    ]
+  }
+]

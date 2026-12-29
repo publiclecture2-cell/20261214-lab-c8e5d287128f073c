@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="card-token" content="__CARD_TOKEN__">
+<title>명동 옛 본관 카드뉴스 | Nyangsroom</title>
+<link rel="stylesheet" href="/cardnews/editor.css">
+<script defer src="/cardnews/editor.js"></script>
+</head>
+<body>
+<header><a href="/">Nyangsroom</a><h1>카드뉴스 편집기</h1><p>글자를 눌러 수정하고, 테두리 위 손잡이로 이동하거나 오른쪽 손잡이로 너비를 바꾸세요.</p></header>
+<main>
+<section class="viewer" aria-label="카드 미리보기">
+<nav><button id="prev">이전</button><output id="counter"></output><button id="next">다음</button></nav>
+<div id="frame"><div id="card"></div></div>
+</section>
+<section class="controls" aria-label="글자 편집">
+<h2>글자 스타일</h2>
+<label>글자 상자 <select id="box"></select></label>
+<label>크기 <input id="size" type="number" min="18" max="220"></label>
+<label>색상 <input id="color" type="color"></label>
+<label>굵기 <select id="weight"><option value="400">보통</option><option value="700">굵게</option></select></label>
+<label>정렬 <select id="align"><option value="left">왼쪽</option><option value="center">가운데</option><option value="right">오른쪽</option></select></label>
+<div class="actions"><button id="undo">되돌리기</button><button id="reset">초기 배치</button><button id="save">저장</button><button id="png">PNG 내려받기</button></div>
+<p id="status" role="status"></p>
+<p><a href="https://eunyang.gltr-ous.us/articles/f830aded7ab18fc0cea140f8b41317a266acd621a70da503d7906a65a5df6511.html">Nyangsroom 기사 읽기</a></p>
+</section>
+</main>
+</body>
+</html>
